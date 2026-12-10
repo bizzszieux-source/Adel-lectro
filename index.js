@@ -1,4 +1,3 @@
-import './style.css';
 import { ouvrirAlternatif } from './alternatif.js';
 import { ouvrirDimensionnement } from './dimensionnement.js';
 import { ouvrirProtections } from './protections.js';
