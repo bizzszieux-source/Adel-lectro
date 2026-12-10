@@ -140,7 +140,7 @@ function afficherPage(contenu) {
       <div class="logo"><img src="./logo.svg" alt="" width="240" height="107" style="max-width:100%;height:auto;display:block;margin:auto"></div>
       <h1>ADEL ÉLEC</h1>
       <p>Électrotechnique &amp; Formation</p>
-      <div class="version">Version 2.0</div>
+      <div class="version">Version 2.1</div>
     </header>
 
     <main>
@@ -167,6 +167,8 @@ function accueil() {
         Apprendre, calculer, simuler
         et maîtriser l'électrotechnique.
       </p>
+      <a href="https://docs.google.com/forms/d/e/1FAIpQLSfAPXgL8WgbUBQCWipIoIyTVuptsKXjx2IS_HkGZmDxBgJRBg/viewform?usp=publish-editor" target="_blank" rel="noopener noreferrer" class="btn" style="display:inline-block;margin-top:18px;background:#facc15;color:#0b1220;font-weight:bold;text-decoration:none">📝 Inscription apprenant</a>
+      <p style="margin-top:10px;font-size:14px">Inscription facultative via Google Forms (connexion Internet nécessaire).</p>
     </section>
 
     <h2 class="titre-module">
