@@ -140,7 +140,7 @@ function afficherPage(contenu) {
       <div class="logo"><img src="./logo.svg" alt="" width="240" height="107" style="max-width:100%;height:auto;display:block;margin:auto"></div>
       <h1>ADEL ÉLEC</h1>
       <p>Électrotechnique &amp; Formation</p>
-      <div class="version">Version 1.2</div>
+      <div class="version">Version 2.0</div>
     </header>
 
     <main>
