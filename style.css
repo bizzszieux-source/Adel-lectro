@@ -1,0 +1,505 @@
+/* CONFIGURATION GENERALE */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #0b1220;
+  color: #ffffff;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+/* EN-TETE */
+
+header {
+  background: linear-gradient(135deg, #14243d, #1e3a5f);
+  padding: 30px 15px;
+  text-align: center;
+  border-bottom: 3px solid #facc15;
+}
+
+.logo {
+  font-size: 45px;
+  margin-bottom: 10px;
+}
+
+header h1 {
+  margin: 0;
+  color: #facc15;
+  font-size: 28px;
+  letter-spacing: 1px;
+}
+
+header p {
+  color: #b6c7df;
+  font-size: 14px;
+}
+
+.version {
+  display: inline-block;
+  background: #0b1220;
+  color: #60a5fa;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+/* CONTENU PRINCIPAL */
+
+main {
+  max-width: 1200px;
+  margin: auto;
+  padding: 20px;
+  min-height: 60vh;
+}
+
+.bienvenue {
+  background: #192b44;
+  border: 1px solid #304a69;
+  border-radius: 15px;
+  padding: 20px;
+  margin-bottom: 25px;
+}
+
+.bienvenue h2 {
+  margin-top: 0;
+  color: #facc15;
+  font-size: 20px;
+}
+
+.bienvenue p {
+  color: #b6c7df;
+  line-height: 1.6;
+  margin-bottom: 0;
+}
+
+.titre-module {
+  font-size: 21px;
+  margin-bottom: 20px;
+}
+
+.description {
+  color: #b6c7df;
+}
+
+/* GRILLE DES MODULES */
+
+.modules {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 15px;
+}
+
+.module {
+  min-height: 140px;
+  padding: 20px 10px;
+  background: #192b44;
+  border: 1px solid #304a69;
+  border-radius: 14px;
+  color: #ffffff;
+  cursor: pointer;
+  text-align: center;
+  transition: all 0.2s ease;
+}
+
+.module:hover {
+  background: #243f60;
+  border-color: #facc15;
+  transform: translateY(-4px);
+}
+
+.module:active {
+  transform: scale(0.97);
+}
+
+.icone {
+  display: block;
+  font-size: 36px;
+  margin-bottom: 12px;
+}
+
+.module h3 {
+  font-size: 14px;
+  line-height: 1.4;
+  margin: 0;
+}
+
+/* BOUTONS */
+
+.btn {
+  background: #243f60;
+  border: 1px solid #304a69;
+  color: white;
+  padding: 13px 20px;
+  border-radius: 9px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.btn:hover {
+  border-color: #facc15;
+}
+
+button:focus-visible,
+input:focus-visible {
+  outline: 2px solid #facc15;
+  outline-offset: 3px;
+}
+
+/* CALCULATEURS */
+
+.calculateur {
+  max-width: 650px;
+  margin: 20px auto;
+  padding: 25px;
+  background: #192b44;
+  border: 1px solid #304a69;
+  border-radius: 15px;
+}
+
+.formule {
+  background: #0b1220;
+  color: #facc15;
+  border-radius: 10px;
+  text-align: center;
+  padding: 20px 10px;
+  font-size: 24px;
+  font-weight: bold;
+  line-height: 1.5;
+}
+
+.calculateur label {
+  display: block;
+  margin: 20px 0 8px;
+  color: #b6c7df;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.calculateur input {
+  width: 100%;
+  padding: 15px;
+  background: #0b1220;
+  border: 1px solid #304a69;
+  border-radius: 8px;
+  color: white;
+  font-size: 17px;
+}
+
+.calculer {
+  width: 100%;
+  margin-top: 25px;
+  background: #facc15;
+  color: #0b1220;
+  font-weight: bold;
+}
+
+.calculer:hover {
+  background: #eab308;
+}
+
+.resultat {
+  margin: 20px 0;
+  padding: 25px 10px;
+  border: 1px solid #facc15;
+  background: #0b1220;
+  border-radius: 10px;
+  color: #facc15;
+  font-size: 24px;
+  font-weight: bold;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+
+.note {
+  color: #94a3b8;
+  font-size: 12px;
+  line-height: 1.6;
+  margin-top: 20px;
+}
+
+/* MESSAGE */
+
+#message {
+  margin-top: 20px;
+  color: #facc15;
+  text-align: center;
+  line-height: 1.5;
+}
+
+/* PIED DE PAGE */
+
+footer {
+  padding: 25px 15px;
+  text-align: center;
+  background: #101c30;
+  border-top: 1px solid #304a69;
+  color: #94a3b8;
+  font-size: 12px;
+}
+
+footer strong {
+  color: #facc15;
+}
+
+/* ADAPTATION AUX SMARTPHONES */
+
+@media (max-width: 600px) {
+  header h1 {
+    font-size: 23px;
+  }
+
+  main {
+    padding: 12px;
+  }
+
+  .modules {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+
+  .module {
+    min-height: 125px;
+    padding: 15px 8px;
+  }
+
+  .module h3 {
+    font-size: 13px;
+  }
+
+  .icone {
+    font-size: 30px;
+  }
+
+  .calculateur {
+    padding: 15px;
+  }
+
+  .formule {
+    font-size: 20px;
+  }
+}
+
+/* ==================================
+   MODULE MONOPHASE ET TRIPHASE
+   ================================== */
+
+/* LISTES DEROULANTES */
+
+.calculateur select {
+  width: 100%;
+  padding: 15px;
+  background: #0b1220;
+  color: #ffffff;
+  border: 1px solid #304a69;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.calculateur select:focus {
+  outline: 2px solid #facc15;
+}
+
+/* DIAGRAMMES ET SCHEMAS */
+
+#diagramme,
+#schema {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #0b1220;
+  border: 1px solid #304a69;
+  border-radius: 12px;
+  margin: 20px 0;
+  padding: 10px;
+}
+
+/* AFFICHAGE DES RESULTATS */
+
+.calculateur .resultat {
+  line-height: 1.9;
+  font-size: 22px;
+  font-weight: bold;
+  overflow-wrap: anywhere;
+}
+
+.calculateur .resultat div {
+  padding: 8px 0;
+}
+
+/* AFFICHAGE DES FORMULES */
+
+#formules {
+  font-size: 21px;
+  line-height: 1.9;
+  margin-top: 20px;
+}
+
+/* ANIMATION DES DIAGRAMMES */
+
+#diagramme line,
+#schema line {
+  transition: all 0.15s ease;
+}
+
+/* ADAPTATION AUX SMARTPHONES */
+
+@media (max-width: 600px) {
+  .calculateur select {
+    font-size: 16px;
+    padding: 12px;
+  }
+
+  .calculateur .resultat {
+    font-size: 18px;
+  }
+
+  #formules {
+    font-size: 18px;
+  }
+
+  #diagramme,
+  #schema {
+    padding: 5px;
+  }
+}
+
+/* ==================================
+   LABORATOIRE VIRTUEL ELECTROTECHNIQUE
+   ================================== */
+
+/* CURSEURS INTERACTIFS */
+
+.calculateur input[type='range'] {
+  appearance: none;
+  -webkit-appearance: none;
+  width: 100%;
+  height: 12px;
+  padding: 0 !important;
+  margin: 15px 0 25px;
+  background: #304a69;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+/* CURSEURS CHROME ET ANDROID */
+
+.calculateur input[type='range']::-webkit-slider-thumb {
+  appearance: none;
+  -webkit-appearance: none;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: #facc15;
+  border: 3px solid #ffffff;
+  box-shadow: 0 0 8px #facc1555;
+  cursor: grab;
+}
+
+/* CURSEURS FIREFOX */
+
+.calculateur input[type='range']::-moz-range-thumb {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #facc15;
+  border: 3px solid #ffffff;
+  cursor: grab;
+}
+
+/* VALEURS DES CURSEURS */
+
+.calculateur label strong {
+  color: #facc15;
+  font-size: 17px;
+}
+
+/* SCHEMAS ET GRAPHIQUES */
+
+.calculateur svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #0b1220;
+  border: 1px solid #304a69;
+  border-radius: 12px;
+  margin: 20px 0;
+}
+
+/* OSCILLOSCOPE VIRTUEL */
+
+#ecranScope {
+  background: #06100c;
+  border: 3px solid #304a69;
+  border-radius: 12px;
+  padding: 5px;
+  box-shadow: inset 0 0 20px #00000066;
+}
+
+/* VERIFICATION DES LOIS DE KIRCHHOFF */
+
+#verification:not(:empty) {
+  padding: 20px;
+  margin: 20px 0;
+  background: #0b1220;
+  border: 1px solid #304a69;
+  border-radius: 12px;
+  line-height: 1.7;
+}
+
+#verification h3 {
+  color: #facc15;
+  font-size: 17px;
+}
+
+#verification p {
+  text-align: center;
+}
+
+/* TITRES DES SIMULATEURS */
+
+.calculateur h3 {
+  color: #b6c7df;
+  margin-top: 25px;
+}
+
+/* OPTIMISATION POUR ANDROID */
+
+@media (max-width: 600px) {
+  .calculateur input[type='range'] {
+    height: 14px;
+    margin-bottom: 25px;
+  }
+
+  .calculateur input[type='range']::-webkit-slider-thumb {
+    width: 28px;
+    height: 28px;
+  }
+
+  .calculateur label {
+    line-height: 1.6;
+  }
+
+  .calculateur svg {
+    margin: 12px 0;
+  }
+
+  .calculateur .resultat {
+    font-size: 18px;
+  }
+
+  #verification {
+    padding: 12px;
+  }
+}
+
+/* FIN DU MODULE SIMULATEURS */
